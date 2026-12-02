@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-01T15:33:33.112313",
+  "lastUpdate": "2026-12-02T13:43:49.269753",
   "totalReceitas": 21864.0,
   "totalGastos": 20695.58,
   "saldoTotal": 1168.42,
@@ -7990,18 +7990,10 @@
     "parcela_mensal": 500,
     "plr_extra": 4000,
     "total_parcelas": 30,
-    "parcelas_pagas": 6,
-    "saldo_devedor": 27500,
+    "parcelas_pagas": 7,
+    "saldo_devedor": 27000,
     "fim_previsto": "2028-11",
     "proximas_parcelas": [
-      {
-        "parcela": 7,
-        "data": "2026-12-01",
-        "valor_total": 500,
-        "mes_plr": false,
-        "saldo_apos": 27500,
-        "status": "Pendente"
-      },
       {
         "parcela": 8,
         "data": "2027-01-01",
@@ -8040,6 +8032,14 @@
         "valor_total": 500,
         "mes_plr": false,
         "saldo_apos": 21000,
+        "status": "Pendente"
+      },
+      {
+        "parcela": 13,
+        "data": "2027-06-01",
+        "valor_total": 500,
+        "mes_plr": false,
+        "saldo_apos": 20500,
         "status": "Pendente"
       }
     ],
